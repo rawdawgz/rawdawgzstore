@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Raw Dawgz — For Those Who Fight Beyond the Mats</title>
+
+  <style>
+  /* ===== PURE MINIMAL DARK THEME ===== */
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#0b0b0b;
+    --muted:#9a9a9a;
+    --text:#f4f4f4;
+    --accent:#e63946;
+    --max:1100px;
+    --pad:32px;
+    --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit}
+  h1,h2,h3{font-weight:800;letter-spacing:1px}
+
+  /* NAV */
+  nav{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px var(--pad);
+    border-bottom:1px solid rgba(255,255,255,0.05);
+  }
+  nav .brand{font-weight:900;letter-spacing:3px}
+  nav .links a{margin-left:20px;color:var(--muted);font-weight:600;font-size:14px}
+  nav .links a:hover{color:var(--text)}
+
+  /* HERO */
+  .hero{
+    height:70vh;min-height:420px;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:var(--bg) center/cover no-repeat;
+    /* 🔻 To add hero background image:
+       background-image: url('images/hero-bg.jpg'); */
+  }
+  .hero h1{font-size:48px;margin-bottom:10px}
+  .hero p{color:var(--muted);font-weight:600}
+
+  /* CONTAINER */
+  .container{max-width:var(--max);margin:0 auto;padding:60px var(--pad)}
+
+  /* SECTION */
+  section{margin-bottom:80px}
+  .muted{color:var(--muted)}
+
+  /* CTA buttons */
+  .cta-row{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+  .cta{
+    padding:12px 18px;border-radius:6px;
+    background:var(--accent);color:#fff;font-weight:700;letter-spacing:0.5px
+  }
+  .ghost{
+    background:transparent;border:1px solid rgba(255,255,255,0.1);
+    color:var(--muted)
+  }
+
+  /* PRODUCTS */
+  .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+  .product{
+    background:transparent;padding:10px 0;display:flex;flex-direction:column;gap:10px
+  }
+  .product img{
+    width:100%;border-radius:6px;object-fit:cover;
+    /* 🔻 Replace src below each image tag with your own product photo */
+  }
+  .product h2{font-size:18px}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;
+    padding:10px 14px;border-radius:6px;font-weight:700;font-size:14px
+  }
+
+  /* CONTACT GRID */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .link{color:var(--accent)}
+
+  /* FOOTER */
+  footer{padding:30px var(--pad);border-top:1px solid rgba(255,255,255,0.05);text-align:center;color:var(--muted);font-size:13px}
+
+  @media(max-width:720px){
+    nav .links{display:none}
+    nav{justify-content:center}
+    .hero h1{font-size:34px}
+  }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <div class="brand">
+    <!-- 🔻 Replace text with logo image if desired:
+         <img src="images/logo.png" alt="Raw Dawgz" style="height:40px" /> -->
+    RAW DAWGZ
+  </div>
+  <div class="links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ===== HERO / HOME ===== -->
+<header id="home" class="hero">
+  <div>
+    <h1>RAW DAWGZ</h1>
+    <p>For Those Who Fight Beyond the Mats</p>
+  </div>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<main class="container">
+  <section id="about">
+    <h1>About</h1>
+    <p style="margin-top:16px" class="muted">
+      Raw Dawgz is built for those who live the grind — fighters, hustlers, and anyone who
+      refuses to quit. Each piece carries the discipline of the mat and the resilience of
+      life beyond it. Simple, tough, honest gear for real ones.
+    </p>
+  </section>
+
+  <!-- ===== SHOP ===== -->
+  <section id="shop">
+    <h1>Shop</h1>
+    <p class="muted" style="margin-bottom:20px">Select your tee below — limited drops only.</p>
+
+    <div class="products">
+
+      <div class="product">
+        <!-- 🔻 PRODUCT 1 IMAGE -->
+        <img src="images/tough-times.jpg" alt="Tough Times, Tough People" />
+        <h2>Tough Times, Tough People</h2>
+        <p class="muted">Oversized tee, vintage washed black.</p>
+        <!-- 🔻 Replace link with Stripe or PayPal link -->
+        <a href="#REPLACE_WITH_PAYMENT_LINK" class="btn">Buy Now — $30</a>
+      </div>
+
+      <div class="product">
+        <!-- 🔻 PRODUCT 2 IMAGE -->
+        <img src="images/light-spar.jpg" alt="Light Spar" />
+        <h2>Light Spar</h2>
+        <p class="muted">Everyday comfort. Made for training and chilling.</p>
+        <a href="#REPLACE_WITH_PAYMENT_LINK" class="btn">Buy Now — $28</a>
+      </div>
+
+      <div class="product">
+        <!-- 🔻 PRODUCT 3 IMAGE -->
+        <img src="images/dawgz.jpg" alt="Dawgz" />
+        <h2>Dawgz</h2>
+        <p class="muted">Signature tee. Loyalty over everything.</p>
+        <a href="#REPLACE_WITH_PAYMENT_LINK" class="btn">Buy Now — $32</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h1>Contact</h1>
+    <p class="muted" style="margin-bottom:16px">
+      For orders, collabs, or partnerships — reach us below.
+    </p>
+
+    <div class="contact-grid">
+      <div>
+        <h3>Instagram</h3>
+        <!-- 🔻 Replace with your Instagram link -->
+        <p><a href="#" class="link">@rawdawgz</a></p>
+      </div>
+      <div>
+        <h3>Email</h3>
+        <!-- 🔻 Replace with your email -->
+        <p><a href="mailto:info@rawdawgz.com" class="link">info@rawdawgz.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© <span id="year"></span> Raw Dawgz</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
