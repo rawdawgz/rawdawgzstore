@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAW DAWGZ | For Those Who Fight Beyond the Mats</title>
+  <style>
+    /* ---------- GLOBAL STYLES ---------- */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+    }
+    a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: #ff0000;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #000;
+      border-bottom: 1px solid #222;
+    }
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .hero {
+      padding: 150px 20px;
+      background-color: #000;
+    }
+    .hero h1 {
+      font-size: 60px;
+      letter-spacing: 2px;
+    }
+    .hero p {
+      font-size: 20px;
+      color: #ccc;
+      margin-top: 10px;
+    }
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-top: 50px;
+    }
+    .product {
+      border: 1px solid #222;
+      padding: 30px;
+      background-color: #0a0a0a;
+      border-radius: 6px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+    .product h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    .product button {
+      background-color: #ff0000;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .product button:hover {
+      background-color: #cc0000;
+    }
+    footer {
+      padding: 50px 20px;
+      border-top: 1px solid #222;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+  <header>
+    <!-- 🔻 ADD YOUR LOGO IMAGE BELOW 🔻 -->
+    <!-- Example: <img src="logo.png" alt="Raw Dawgz Logo" height="40"> -->
+    <h2>RAW DAWGZ</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <h1>RAW DAWGZ</h1>
+    <p>For Those Who Fight Beyond the Mats</p>
+    <!-- 🔻 You can add a background image here if you like 🔻 -->
+    <!-- Example: background-image: url('hero.jpg'); in CSS -->
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about">
+    <h2>ABOUT</h2>
+    <p>
+      RAW DAWGZ was built for fighters, grapplers, and those who live with grit.
+      We don’t stop at the mats — we carry that fight into everything we do.
+      Minimal. Honest. Hard.
+    </p>
+  </section>
+
+  <!-- ================= SHOP SECTION ================= -->
+  <section id="shop">
+    <h2>SHOP</h2>
+    <div class="shop-grid">
+
+      <!-- 🔻 PRODUCT 1 IMAGE GOES HERE 🔻 -->
+      <div class="product">
+        <img src="tough-times.jpg" alt="Tough Times, Tough People" />
+        <h3>Tough Times, Tough People</h3>
+        <p>Vintage-washed oversized tee.</p>
+        <button>Buy Now</button> <!-- 🔻 ADD PAYMENT LINK HERE 🔻 -->
+      </div>
+
+      <!-- 🔻 PRODUCT 2 IMAGE GOES HERE 🔻 -->
+      <div class="product">
+        <img src="light-spar.jpg" alt="Light Spar" />
+        <h3>Light Spar</h3>
+        <p>Soft cotton, relaxed fit, for real ones only.</p>
+        <button>Buy Now</button> <!-- 🔻 ADD PAYMENT LINK HERE 🔻 -->
+      </div>
+
+      <!-- 🔻 PRODUCT 3 IMAGE GOES HERE 🔻 -->
+      <div class="product">
+        <img src="dawgz.jpg" alt="Dawgz" />
+        <h3>Dawgz</h3>
+        <p>Signature Raw Dawgz statement piece.</p>
+        <button>Buy Now</button> <!-- 🔻 ADD PAYMENT LINK HERE 🔻 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact">
+    <h2>CONTACT</h2>
+    <p>Questions? Collaborations? Sponsorships?</p>
+    <p>Email us at: <a href="mailto:rawdawgzbrand@gmail.com">rawdawgzbrand@gmail.com</a></p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>© 2025 RAW DAWGZ — For Those Who Fight Beyond the Mats.</p>
+  </footer>
+</body>
+</html>
